@@ -37,6 +37,7 @@ export const skillModuleCopies = [
     "skills/hyperframes/scripts/lib/main-module.mjs",
     [
       "skills/media-use/audio/scripts/lib/main-module.mjs",
+      "skills/video-editing/scripts/lib/main-module.mjs",
       "packages/cli/src/media-use/lib/main-module.mjs",
     ],
   ],
@@ -52,6 +53,7 @@ export const skillModuleCopies = [
     [
       "skills/media-use/scripts/lib/literal-media-input.mjs",
       "skills/figma/scripts/lib/literal-media-input.mjs",
+      "skills/video-editing/scripts/lib/literal-media-input.mjs",
       "packages/cli/src/media-use/lib/literal-media-input.mjs",
     ],
   ],
@@ -64,6 +66,7 @@ export const skillModuleCopies = [
     [
       "skills/media-use/scripts/lib/windows-exe-search.mjs",
       "skills/figma/scripts/lib/windows-exe-search.mjs",
+      "skills/video-editing/scripts/lib/windows-exe-search.mjs",
       // The CLI build replaces the published media-use scripts/lib with this folder.
       "packages/cli/src/media-use/lib/windows-exe-search.mjs",
     ],

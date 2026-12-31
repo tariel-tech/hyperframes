@@ -30,6 +30,7 @@ export const CORE_SKILLS = {
   "hyperframes-cli": 8224,
   "hyperframes-registry": 5536,
   "media-use": 5536,
+  "video-editing": 5536,
   figma: 7584,
   slideshow: 5536,
   "remotion-to-hyperframes": 5536,
