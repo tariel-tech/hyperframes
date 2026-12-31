@@ -16,6 +16,7 @@ MP4.
 - `/media-use` — get or make any media (music, sound effects, images, voiceover, avatar and generated video, transcripts, cutouts, colour grades) and mix placed audio.
 - `/reverse-any-video` — rebuild any video file as an editable HyperFrames project and check it against the original frame by frame (HyperFrames Pro).
 - `/style-sampling` — make a new episode on your topic in one of five proven styles (HyperFrames Pro).
+- `/video-editing` — edit real footage like a professional editor: pick takes, cut a talking head, interview, vlog or podcast, remove pauses and fillers, B-roll, J/L cuts, punch-ins, pacing, sound, colour matching and final QC.
 - `/figma` — bring a Figma design, frame, logo or brand into a video.
 - `/slideshow` — a presentation or pitch deck. Output is a navigable deck, not a rendered MP4.
 - `/remotion-to-hyperframes` — bring existing video code or footage into HyperFrames (Remotion first; also Motion Canvas, Lottie, Three.js, canvas, or renders from other tools) and verify it frame by frame against the original.
@@ -45,7 +46,7 @@ npx hyperframes preview --background  # agent-safe persistent Studio preview
 npx hyperframes preview --status      # verify the persistent preview is listening
 npx hyperframes preview --stop        # stop it when review is finished
 npx hyperframes memory --json         # what the person asked agents to remember, on every project
-npx hyperframes check  # lint + runtime + layout + motion + contrast (one command)
+npx hyperframes check        # lint + runtime + layout + motion + contrast (one command)
 npx hyperframes snapshot --at 1,3,5  # PNG frames at those seconds, to look at before rendering
 npm run render       # render to MP4
 npm run share        # share a rendered video for review and get a link

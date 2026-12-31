@@ -158,7 +158,7 @@ function verifyUpgradeWithCheckedInManifests(t: TestContext, transport: "git" | 
   assert.ok(!existsSync(join(newCache, "bun.lock")));
 
   const fullDetails = runClaude("plugin", "details", "hyperframes@hyperframes");
-  assert.match(fullDetails, /Skills\s*\(9\)/);
+  assert.match(fullDetails, /Skills\s*\(10\)/);
   assert.doesNotMatch(fullDetails, /agent-wrapped/);
 
   const coreDetails = runClaude("plugin", "details", "core-skills@hyperframes");
